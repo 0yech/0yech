@@ -1,4 +1,4 @@
-# Hi There 💚
+# Hi There
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=24F75E&vCenter=true&width=435&height=80&lines=I+love+fried+shrimps)](https://git.io/typing-svg)
 
 **0yech's my Github name, but I usually go by Cheyo.**
