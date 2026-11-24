@@ -18,15 +18,6 @@ Latest project : [42's transcendence](https://github.com/0yech/transcendence)
 
 Very fond of those two too : [Webserv](https://github.com/stellaaash/webserv) and [MiniRT](https://github.com/stellaaash/MiniRT) with [Stellaaash](https://github.com/stellaaash/)
 
-## Objectives
-
-I look forward to trying out specific fields in the future, such as :
-- 💾 Low level
-- 💖 Rust 
-- ⌨️ Game dev
-- 🕹️ Game design
-- Probably more to come
-
 ## Terrible Decision making/Banger trackrecord
 - I have a creative mind, so i threw away Frontend for Backend.
 - Python and Django were hot, so i used Ruby on Rails.
