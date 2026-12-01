@@ -8,7 +8,7 @@ I currently am at 42 Lausanne working on their specialization projects. It's bee
 
 Discord : cheyo
 
-[WIP Website](https://0ye.ch/)
+[WIP Website](https://gcn.0ye.ch/)
 
 ## Currently working on
 
